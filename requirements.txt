@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+xgboost
+scikit-learn
+jupyter
+streamlit
+joblib
+tabula-py
+geopandas
+shapely
+requests
+earthengine-api
